@@ -1,6 +1,6 @@
 # StaticServe (`OnTheVerg3/static-serve`)
 
-Private static asset repository organized for serving versioned game assets, resource packs, and machine-readable integrity manifests (SHA-1 and SHA-256).
+Public static asset repository organized for serving versioned game assets, resource packs, and machine-readable integrity manifests (SHA-1 and SHA-256) over GitHub Pages HTTPS.
 
 ## Directory Layout
 
