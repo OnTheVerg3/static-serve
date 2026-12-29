@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "server": "newron4",
+  "minecraft_java_version": "1.21.11",
+  "resource_pack_format": [
+    75,
+    0
+  ],
+  "packs": {
+    "java": {
+      "path": "minecraft/newron4/packs/newron4-java-1.21.11.zip",
+      "size_bytes": 71346,
+      "sha1": "bce849b814661db6401f903299e7bcc6c8adfb32",
+      "sha256": "bb10808b47f69aa87acfc275e1d4df8f45d7364513521febe19b4b10ad2bb998"
+    },
+    "bedrock": {
+      "path": "minecraft/newron4/packs/newron4-bedrock.mcpack",
+      "format_version": 2,
+      "size_bytes": 58839,
+      "sha1": "6035d181edeeb0ba75cf619837521c5e18db2e9d",
+      "sha256": "6cacdb51db9e6fa1e2ec0318afb4f461289672adac493728c973f394a5094a9b"
+    }
+  }
+}
