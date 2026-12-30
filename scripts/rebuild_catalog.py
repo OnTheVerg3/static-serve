@@ -10,7 +10,7 @@ from pathlib import Path
 from typing import Any
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-ASSET_SUFFIXES = {".zip", ".mcpack", ".png", ".jpg", ".jpeg", ".webp", ".json", ".toml", ".txt"}
+ASSET_SUFFIXES = {".zip", ".mcpack", ".jar", ".png", ".jpg", ".jpeg", ".webp", ".json", ".toml", ".txt"}
 EXCLUDED_TOP = {".git", ".github", "scripts", "__pycache__"}
 EXCLUDED_FILES = {"catalog.json", "manifest.json", "README.md", ".gitignore", ".nojekyll"}
 
@@ -76,6 +76,20 @@ def main() -> int:
                 "format_version": 2,
                 **hash_file(bedrock_pack),
             }
+        mods_dir = nr4_dir / "mods"
+        if mods_dir.is_dir():
+            mod_jars = sorted(p for p in mods_dir.glob("*.jar") if p.is_file())
+            if mod_jars:
+                nr4_manifest["mods"] = [
+                    {
+                        "name": jar.name,
+                        "loader": "fabric",
+                        "minecraft_version": "1.21.11",
+                        "path": jar.relative_to(REPO_ROOT).as_posix(),
+                        **hash_file(jar),
+                    }
+                    for jar in mod_jars
+                ]
         (nr4_dir / "manifest.json").write_text(json.dumps(nr4_manifest, indent=2) + "\n", encoding="utf-8")
 
     print(json.dumps({"ok": True, "asset_count": len(assets), "assets": assets}, indent=2))

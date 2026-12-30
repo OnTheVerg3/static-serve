@@ -12,7 +12,9 @@ Public static asset repository organized for serving versioned game assets, reso
 │   └── rebuild_catalog.py         # Deterministic manifest & checksum generator
 └── minecraft/
     └── newron4/
-        ├── manifest.json          # NewRON4 1.21.11 Java & Bedrock resource pack metadata
+        ├── manifest.json          # NewRON4 1.21.11 Java/Bedrock packs and optional Fabric client mod metadata
+        ├── mods/
+        │   └── newron4-bedrock-skins-1.0.0-mc1.21.11.jar
         └── packs/
             ├── newron4-java-1.21.11.zip
             └── newron4-bedrock.mcpack

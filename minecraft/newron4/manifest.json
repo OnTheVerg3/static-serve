@@ -16,9 +16,20 @@
     "bedrock": {
       "path": "minecraft/newron4/packs/newron4-bedrock.mcpack",
       "format_version": 2,
-      "size_bytes": 58839,
-      "sha1": "6035d181edeeb0ba75cf619837521c5e18db2e9d",
-      "sha256": "6cacdb51db9e6fa1e2ec0318afb4f461289672adac493728c973f394a5094a9b"
+      "size_bytes": 62590,
+      "sha1": "48259f3e68e38ea63223b8d036250afd53c2f492",
+      "sha256": "0c99f3a4a4545c9ab602d93014400f445c77f84928f2735262c697aafb16a060"
     }
-  }
+  },
+  "mods": [
+    {
+      "name": "newron4-bedrock-skins-1.0.0-mc1.21.11.jar",
+      "loader": "fabric",
+      "minecraft_version": "1.21.11",
+      "path": "minecraft/newron4/mods/newron4-bedrock-skins-1.0.0-mc1.21.11.jar",
+      "size_bytes": 48245,
+      "sha1": "b02f56a96b7abeaf24d7561e6efd4888cf734719",
+      "sha256": "302605f7b5776a6342239bba18f103d9650884e0a606fe3cdb452033ec67c6b6"
+    }
+  ]
 }
